@@ -1,7 +1,7 @@
 {
-  "version": 4,
-  "notes": "تحديث اللعبة 1.6.0: شكل الحقول الجديد وحجم الخريطة والدخول. لمس لوحة البوت ما يوقفه، وإزالة أزرار الكمبيوتر",
-  "size": 77995655,
-  "sha256": "40f4dabc6cd9bbc3459afec3b3a486227070c1be40395162883d2dbcebba3561",
-  "url": "https://github.com/Almahmeed722/mazayen-bot-releases/releases/download/apk-4/MazayenBot.apk"
+  "version": 5,
+  "notes": "البوت ينزل في قائمة حسابات قوقل لين يلقى الحساب (أكثر من 9 حسابات)، ويختار الإيميل المطابق بالضبط",
+  "size": 77995659,
+  "sha256": "f8dda47c0434ad8fe38b626c7cf88420d00af743c2f3030fd5c97ffb563af84a",
+  "url": "https://github.com/Almahmeed722/mazayen-bot-releases/releases/download/apk-5/MazayenBot.apk"
 }
