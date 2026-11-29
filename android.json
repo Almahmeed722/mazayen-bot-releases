@@ -1,7 +1,7 @@
 {
-  "version": 5,
-  "notes": "البوت ينزل في قائمة حسابات قوقل لين يلقى الحساب (أكثر من 9 حسابات)، ويختار الإيميل المطابق بالضبط",
-  "size": 77995659,
-  "sha256": "f8dda47c0434ad8fe38b626c7cf88420d00af743c2f3030fd5c97ffb563af84a",
-  "url": "https://github.com/Almahmeed722/mazayen-bot-releases/releases/download/apk-5/MazayenBot.apk"
+  "version": 6,
+  "notes": "إصلاح: زر Stop the bot يوقف البوت فعلاً وما يرجع يشتغل لحاله، وزر إيقاف للحساب المتوقف بسبب اللمس",
+  "size": 77995679,
+  "sha256": "6776f3528ca36ea921d67d76f0b922841fe9153bd0f477f51c2a61225181254c",
+  "url": "https://github.com/Almahmeed722/mazayen-bot-releases/releases/download/apk-6/MazayenBot.apk"
 }
